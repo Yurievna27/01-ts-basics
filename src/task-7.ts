@@ -9,4 +9,3 @@ processOrder(101, (id) => {
 processOrder(102, (id) => {
   console.log(`Order ${id} is sent to delivery`);
 });
-// processOrder(103, (id: string) => console.log(id))
